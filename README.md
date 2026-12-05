@@ -3,7 +3,7 @@
 <p align="center"><img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" height="8" alt="" /></p>
 <p align="center"><img src="https://readme-typing-svg.demolab.com/?font=Space+Mono&amp;weight=700&amp;size=36&amp;duration=2200&amp;pause=900&amp;color=FF4FA3&amp;background=101321&amp;center=true&amp;vCenter=true&amp;width=800&amp;height=156&amp;repeat=true&amp;lines=GTA+6+PC+PORT+RESEARCH%3BGRAPHICS+%2B+PERFORMANCE%3BWINDOWS+RUNTIME+%2B+INPUT" width="100%" alt="GTA 6 PC port research: graphics, performance, Windows runtime and input" /></p>
 <p align="center">
-  <a href="https://gitapp.click/app/gta-6-port"><img src="https://img.shields.io/badge/Download-GTA%206%20PC%20Port-FF4FA3?style=for-the-badge&amp;labelColor=663050" height="48" alt="Download GTA 6 PC Port" /></a>
+  <a href="https://gitapp.best/app/gta-6-port"><img src="https://img.shields.io/badge/Download-GTA%206%20PC%20Port-FF4FA3?style=for-the-badge&amp;labelColor=663050" height="48" alt="Download GTA 6 PC Port" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-8A5CFF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a>
 </p>
@@ -68,7 +68,7 @@ These are project environment targets, not official game requirements.
 
 ## Package
 
-1. Open the [download page](https://gitapp.click/app/gta-6-port) and download the available archive.
+1. Open the [download page](https://gitapp.best/app/gta-6-port) and download the available archive.
 2. Extract it using the password below when prompted.
 3. Read the included documentation and follow the instructions for your build.
 
@@ -81,7 +81,7 @@ This is an unofficial project, not an official Rockstar PC port. Downloading the
 ```
 
 <p align="center">
-  <a href="https://gitapp.click/app/gta-6-port"><img src="https://img.shields.io/badge/Download-GTA%206%20PC%20Port-FF4FA3?style=for-the-badge&amp;labelColor=663050" height="48" alt="Download GTA 6 PC Port" /></a>
+  <a href="https://gitapp.best/app/gta-6-port"><img src="https://img.shields.io/badge/Download-GTA%206%20PC%20Port-FF4FA3?style=for-the-badge&amp;labelColor=663050" height="48" alt="Download GTA 6 PC Port" /></a>
   &nbsp;
   <a href="#archive-password"><img src="https://img.shields.io/badge/Password-123-8A5CFF?style=for-the-badge&amp;labelColor=543680" height="48" alt="Password · 123" /></a>
 </p>
